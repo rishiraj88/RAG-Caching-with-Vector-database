@@ -1,0 +1,4 @@
+Course ID,Title,Description
+"1001,""Big Data for enterprises"",""Learn how to architect batch processing for established businesses and industry leaders."""
+"1002,""MLOps Essentials"",""need for MLOps: the models to be effective and safe and they should perform in line with business goals. Model monitoring helps data scientists and MLOps engineers to cater to this need."""
+"1003,""Apache Kafka Essentials"",""the fundamentals and basic functionalities of Kafka, such as messages, topics, logs etc."""
