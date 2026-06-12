@@ -1,4 +1,4 @@
-# RAG-Caching-with-Vector-database
+# RAG Caching with Vector database
 a caching solution for semantic search and hybrid search, built with:
 - Milvus (a powerful vector DB offering)
 - LangChain
