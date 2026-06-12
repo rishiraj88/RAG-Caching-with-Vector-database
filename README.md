@@ -12,5 +12,5 @@ This project showcases retrieval-augmented generation (RAG).
 - **GitHub:** <https://github.com/rishiraj88>
 
 ## Credits and Gratitude
-- Thank all who have mentored, taught and guided. Also, always appreciate who have supported with pair programming and more.
+- Thank all who have mentored, taught and guided. Also, always appreciate who have supported my work with pair programming and more.
 
